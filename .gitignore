@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+*.log
+preview-*.png
+src/
+wrangler.toml
+wrangler.jsonc
+package.json
+package-lock.json
